@@ -1,5 +1,9 @@
 # เขียนไทย
 
+<!-- yarkr:badges:start -->
+[![Indexed on Yarkr](https://api.yarkr.com/functions/v1/api/api/v1/badges/repos/chakrit/kien-thai/version.svg)](https://yarkr.com/arks/chakrit/kien-thai)
+<!-- yarkr:badges:end -->
+
 **skill สอน Claude เขียนภาษาไทยให้คนไทยอ่านสบาย**
 
 > ภาษาไทยที่ AI สร้างมีกลิ่น
@@ -158,6 +162,39 @@ eval ออกมาไม่ดี ขั้นตอนคือ:
 
 ใครเจอกฎที่พลาดหรือผิด เปิด issue หรือ PR ได้ ดูขั้นตอน + รูปแบบ slug ใน
 [`CONTRIBUTING.md`](CONTRIBUTING.md)
+
+<!-- yarkr:install:start -->
+## Install with Yarkr
+
+This repo is indexed on [Yarkr](https://yarkr.com/arks/chakrit/kien-thai) as the ark [chakrit/kien-thai](https://yarkr.com/arks/chakrit/kien-thai), so its skills install into Claude Code, Codex, Cursor and other agent harnesses with one command.
+
+### CLI
+
+Install the whole ark, which Yarkr keeps equal to this repo:
+
+```bash
+npx yarkr-cli sync chakrit/kien-thai
+```
+
+Or add individual skills:
+
+```bash
+npx yarkr-cli add skill:chakrit/kien-thai/kien-thai
+npx yarkr-cli add skill:chakrit/kien-thai/kode-thai
+```
+
+No Node.js? `curl -fsSL https://yarkr.com/install.sh | sh` (macOS, Linux) or `irm https://yarkr.com/install.ps1 | iex` (Windows PowerShell) installs `yarkr` as a standalone binary; then type `yarkr` in place of `npx yarkr-cli`.
+
+### MCP
+
+Connect your agent to the ark over MCP:
+
+```bash
+npx yarkr-cli mcp add chakrit/kien-thai
+```
+
+Or point any MCP client at `https://api.yarkr.com/functions/v1/api/mcp/o/chakrit/kien-thai`.
+<!-- yarkr:install:end -->
 
 ## License
 
